@@ -35,13 +35,13 @@ const skillsSection = {
   skills: [
     emoji("🛡️ Full-stack web & API development — C#/.NET, React, Angular, TypeScript, Node.js"),
     emoji(
-      "🛡️ Enterprise backend: ASP.NET Core, Entity Framework Core, NestJS, PostgreSQL, GraphQL"
+      "🛡️ Enterprise backend: Go, ASP.NET Core, Entity Framework Core, NestJS, PostgreSQL, GraphQL"
     ),
     emoji(
-      "🛡️ Cloud & DevOps: AWS (Lambda, S3, SQS), Docker, Kubernetes, CI/CD pipelines"
+      "🛡️ Cloud & DevOps: AWS (Lambda, S3, SQS), Docker, Kubernetes, GitHub Actions, Trivy, CI/CD pipelines"
     ),
     emoji(
-      "🛡️ A proven team player with project management experience & a passion for smooth user experiences"
+      "🛡️ A proven team player with project design experience & a passion for smooth user experiences"
     )
     // Previous skills:
     // emoji("🛡️ Front-end web development & UI"),
@@ -242,10 +242,11 @@ const bigProjects = {
       image: require("./assets/images/memento_multiverse.gif"),
       projectName: "Memento Multiverse",
       projectDesc: "Memento Multiverse is a fun and funny web store for merch that appreciates your favorite shows, their inside jokes, and transports you into their worlds.",
-      footerLink: [{
-          name: "Deployed App",
-          url: "https://memento-tv-multiverse.herokuapp.com/"
-        },
+      footerLink: [
+        // {
+        //   name: "Deployed App",
+        //   url: "https://memento-tv-multiverse.herokuapp.com/"
+        // },
         {
           name: "GitHub Repo",
           url: "https://github.com/CodeWarrior-debug/Memento-Multiverse"
@@ -259,10 +260,11 @@ const bigProjects = {
       image: require("./assets/images/PokeBaller.gif"),
       projectName: "PokeBaller",
       projectDesc: "PokeBaller is a Card Inventory Organizer where you can digitally track your Pokemon cards. Eye-candy!",
-      footerLink: [{
-          name: "Deployed App",
-          url: "http://pokeballers.herokuapp.com/"
-        },
+      footerLink: [
+        // {
+        //   name: "Deployed App",
+        //   url: "http://pokeballers.herokuapp.com/"
+        // },
         {
           name: "GitHub Repo",
           url: "https://github.com/CodeWarrior-debug/PokeBaller"

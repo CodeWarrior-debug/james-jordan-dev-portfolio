@@ -161,7 +161,7 @@ const workExperiences = {
       company: "IRALogix",
       companylogo: require("./assets/images/iralogix_logo.svg"),
       date: "Oct 2025 - Present",
-      desc: "Full-stack development on financial technology platform powering $1.3B+ in IRA assets under administration",
+      desc: "Full-stack development on financial technology platform powering $2.5B+ in IRA assets under administration",
       descBullets: [
         "Backend: ASP.NET Core 8 APIs, Entity Framework Core with PostgreSQL, Hangfire job scheduling, AWS Lambda/S3/SQS, Serilog + Datadog monitoring",
         "Frontend: Angular with Material UI & Harness feature flags, React Redux Toolkit, Apollo GraphQL, comprehensive xUnit/NSubstitute test infrastructure"

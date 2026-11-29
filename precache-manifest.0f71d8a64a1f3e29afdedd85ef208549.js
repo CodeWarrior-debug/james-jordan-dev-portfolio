@@ -1,6 +1,6 @@
 self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
-    "revision": "529d9b9ee94e8f1b4c007822e411f351",
+    "revision": "e16741998e22e655e22e0bd159d2f8ef",
     "url": "/james-jordan-dev-portfolio/index.html"
   },
   {
@@ -8,7 +8,7 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/james-jordan-dev-portfolio/static/css/3.00373544.chunk.css"
   },
   {
-    "revision": "346b966c86395f3fd711",
+    "revision": "f448e0906911f5adf30b",
     "url": "/james-jordan-dev-portfolio/static/css/main.76dcc583.chunk.css"
   },
   {
@@ -24,8 +24,8 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/james-jordan-dev-portfolio/static/js/3.1a04f874.chunk.js"
   },
   {
-    "revision": "346b966c86395f3fd711",
-    "url": "/james-jordan-dev-portfolio/static/js/main.26fdc35e.chunk.js"
+    "revision": "f448e0906911f5adf30b",
+    "url": "/james-jordan-dev-portfolio/static/js/main.1c040c33.chunk.js"
   },
   {
     "revision": "3530855a11c31362f4bb",

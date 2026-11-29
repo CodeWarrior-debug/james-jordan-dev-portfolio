@@ -1,8 +1,8 @@
 {
   "files": {
-    "main.css": "/james-jordan-dev-portfolio/static/css/main.76dcc583.chunk.css",
-    "main.js": "/james-jordan-dev-portfolio/static/js/main.1c040c33.chunk.js",
-    "main.js.map": "/james-jordan-dev-portfolio/static/js/main.1c040c33.chunk.js.map",
+    "main.css": "/james-jordan-dev-portfolio/static/css/main.c7027261.chunk.css",
+    "main.js": "/james-jordan-dev-portfolio/static/js/main.e7acefb1.chunk.js",
+    "main.js.map": "/james-jordan-dev-portfolio/static/js/main.e7acefb1.chunk.js.map",
     "runtime-main.js": "/james-jordan-dev-portfolio/static/js/runtime-main.cb97140f.js",
     "runtime-main.js.map": "/james-jordan-dev-portfolio/static/js/runtime-main.cb97140f.js.map",
     "static/js/2.f3bb39af.chunk.js": "/james-jordan-dev-portfolio/static/js/2.f3bb39af.chunk.js",
@@ -11,10 +11,10 @@
     "static/js/3.1a04f874.chunk.js": "/james-jordan-dev-portfolio/static/js/3.1a04f874.chunk.js",
     "static/js/3.1a04f874.chunk.js.map": "/james-jordan-dev-portfolio/static/js/3.1a04f874.chunk.js.map",
     "index.html": "/james-jordan-dev-portfolio/index.html",
-    "precache-manifest.0f71d8a64a1f3e29afdedd85ef208549.js": "/james-jordan-dev-portfolio/precache-manifest.0f71d8a64a1f3e29afdedd85ef208549.js",
+    "precache-manifest.78b434c9a5f21137817f65e3ea8bb88b.js": "/james-jordan-dev-portfolio/precache-manifest.78b434c9a5f21137817f65e3ea8bb88b.js",
     "service-worker.js": "/james-jordan-dev-portfolio/service-worker.js",
     "static/css/3.00373544.chunk.css.map": "/james-jordan-dev-portfolio/static/css/3.00373544.chunk.css.map",
-    "static/css/main.76dcc583.chunk.css.map": "/james-jordan-dev-portfolio/static/css/main.76dcc583.chunk.css.map",
+    "static/css/main.c7027261.chunk.css.map": "/james-jordan-dev-portfolio/static/css/main.c7027261.chunk.css.map",
     "static/js/2.f3bb39af.chunk.js.LICENSE.txt": "/james-jordan-dev-portfolio/static/js/2.f3bb39af.chunk.js.LICENSE.txt",
     "static/media/007-Reviews.gif": "/james-jordan-dev-portfolio/static/media/007-Reviews.55d0ad7c.gif",
     "static/media/PokeBaller.gif": "/james-jordan-dev-portfolio/static/media/PokeBaller.aa52dabc.gif",
@@ -28,7 +28,7 @@
   "entrypoints": [
     "static/js/runtime-main.cb97140f.js",
     "static/js/2.f3bb39af.chunk.js",
-    "static/css/main.76dcc583.chunk.css",
-    "static/js/main.1c040c33.chunk.js"
+    "static/css/main.c7027261.chunk.css",
+    "static/js/main.e7acefb1.chunk.js"
   ]
 }

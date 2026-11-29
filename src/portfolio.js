@@ -160,7 +160,7 @@ const workExperiences = {
       role: "Software Engineer",
       company: "IRALogix",
       companylogo: require("./assets/images/iralogix_logo.svg"),
-      date: "Oct 2025 - Present",
+      date: "Oct 2024 - Present",
       desc: "Full-stack development on financial technology platform powering $2.5B+ in IRA assets under administration",
       descBullets: [
         "Backend: ASP.NET Core 8 APIs, Entity Framework Core with PostgreSQL, Hangfire job scheduling, AWS Lambda/S3/SQS, Serilog + Datadog monitoring",
@@ -171,7 +171,7 @@ const workExperiences = {
       role: "Full Stack Web Developer",
       company: "Radiant Digital",
       companylogo: require("./assets/images/radiant_digital_logo.svg"),
-      date: "Apr 2023 - Sep 2025",
+      date: "Apr 2023 - Sep 2024",
       desc: "Built full-stack web applications for enterprise clients including Verizon across React, TypeScript, NestJS microservices, and Apollo GraphQL",
       descBullets: [
         "TypeScript/NestJS backend microservices with Apache Pulsar eventing, Apollo GraphQL with PostgreSQL on AWS, Flyway database migrations",

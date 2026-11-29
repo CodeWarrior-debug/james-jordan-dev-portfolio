@@ -1,0 +1,21 @@
+.headroom {
+  position: relative;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 1;
+}
+
+.headroom-pinned,
+.headroom-unpinned {
+  position: fixed;
+  transition: transform 0.2s ease-in-out;
+}
+
+.headroom-pinned {
+  transform: translateY(0);
+}
+
+.headroom-unpinned {
+  transform: translateY(-100%);
+}

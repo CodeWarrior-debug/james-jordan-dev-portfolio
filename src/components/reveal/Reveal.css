@@ -1,0 +1,21 @@
+/* The offset is applied only while animating, so a hidden element still sits
+   where the IntersectionObserver can see it. */
+.reveal-hidden {
+  opacity: 0;
+}
+
+.reveal-shown {
+  animation-name: reveal-in;
+  animation-fill-mode: both;
+}
+
+@keyframes reveal-in {
+  from {
+    opacity: var(--reveal-opacity);
+    transform: translate(var(--reveal-x), var(--reveal-y));
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}

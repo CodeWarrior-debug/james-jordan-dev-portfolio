@@ -15,7 +15,7 @@
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist/client --nojekyll",
     "test": "vitest run",
-    "format": "prettier --write \"./**/*.{js,css,json}\"",
+    "format": "prettier --write \"./**/*.{js,cjs,ts,tsx,css,json}\"",
     "typecheck": "tsc"
   },
   "dependencies": {
